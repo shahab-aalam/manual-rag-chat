@@ -1,6 +1,6 @@
 # Manual RAG Chat POC
 
-A two-part Angular + FastAPI application. Vector storage and chat sessions are held in Python
+A two-part Angular + FastAPI application. Vector storage and chat sessions are held in Python....
 memory; NumPy is used only for vector math. No ChromaDB or SQLite.
 
 ## Prerequisites
@@ -21,7 +21,7 @@ If Ollama is already running as a service, do not start a second instance.
 ```bash
 cd backend
 python -m venv .venv
-# Windows PowerShell: .venv\Scripts\Activate.ps1
+# Windows PowerShell: .venv\Scripts\Activate.ps1...
 # Windows cmd: .venv\Scripts\activate.bat
 # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
@@ -41,7 +41,7 @@ Open http://localhost:4200
 - Create, select, delete and clear chat sessions
 - Auto-title from the first user message
 - Upload multiple TXT files (5 MB per file)
-- Chunking with overlap, Ollama embeddings, NumPy cosine similarity and top-k retrieval
+- Chunking with overlap, Ollama embeddings, NumPy cosine similarity and top-k retrieval....
 - Source snippets in assistant responses
 - Calculator and country lookup tools
 - Local Ollama models; no cloud LLM API required
@@ -55,7 +55,7 @@ Open http://localhost:4200
   path while keeping the same chunk/index/retrieval interfaces.
 - Tool calling depends on the selected Ollama model supporting tool calls. If your local
   model tag does not support them, use a compatible model or disable tool calling.
-- The assistant can only answer from indexed files when retrieval returns relevant chunks;
+- The assistant can only answer from indexed files when retrieval returns relevant chunks;....
   similarity scores are ranking signals, not proof of factual correctness.
 
 ## API overview
