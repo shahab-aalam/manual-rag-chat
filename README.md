@@ -74,3 +74,8 @@ Environment variables are documented in `backend/.env.example`. They can be set 
 shell before starting Uvicorn. Defaults are localhost Ollama, `llama3.2`, and `nomic-embed-text`.
 
 test line added
+
+added some more text on the dev branch
+
+and more text
+and more more text
