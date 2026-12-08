@@ -1,6 +1,6 @@
 # Manual RAG Chat POC
 
-A two-part Angular + FastAPI application. Vector storage and chat sessions are held in Python
+A two-part Angular + FastAPI application. Vector storage and chat sessions are held in Python....
 memory; NumPy is used only for vector math. No ChromaDB or SQLite.
 
 ## Prerequisites
@@ -21,7 +21,7 @@ If Ollama is already running as a service, do not start a second instance.
 ```bash
 cd backend
 python -m venv .venv
-# Windows PowerShell: .venv\Scripts\Activate.ps1
+# Windows PowerShell: .venv\Scripts\Activate.ps1...
 # Windows cmd: .venv\Scripts\activate.bat
 # macOS/Linux: source .venv/bin/activate
 pip install -r requirements.txt
