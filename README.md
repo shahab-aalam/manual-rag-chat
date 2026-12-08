@@ -71,7 +71,7 @@ Open http://localhost:4200
 
 ## Configuration
 Environment variables are documented in `backend/.env.example`. They can be set in your
-shell before starting Uvicorn. Defaults are localhost Ollama, `llama3.2`, and `nomic-embed-text`.
+shell before starting Uvicorn. Defaults are localhost Ollama, `llama3.2`, and `nomic-embed-text`.......
 
 test line added
 
@@ -79,3 +79,7 @@ added some more text on the dev branch
 
 and more text
 and more more text
+
+application id: 6115289
+installation id: 190438325
+
